@@ -2,6 +2,7 @@ What Happened in the big china hack?
 
 
 How is a hardware hack different than a software hack?
+Hardware hacks are more difficult to pull off and potentially more devastating, promising the kind of long-term. This attack was something graver than the software-based incidents the world has grown accustomed to seeing
 
 What are the two ways for spies to alter a computer’s hardware?
 One, known as interdiction, consists of manipulating devices as they’re in transit from manufacturer to customer. This approach is favored by U.S. spy agencies, according to documents leaked by former National Security Agency contractor Edward Snowden. The other method involves seeding changes from the very beginning.
