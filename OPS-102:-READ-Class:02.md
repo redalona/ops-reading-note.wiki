@@ -1,4 +1,4 @@
-#Want to build a computer like a pro? This will help you decide!
+# Want to build a computer like a pro? This will help you decide!
 
 ## Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 The CPU (central processing unit) is the core of your computer's performance. The higher the processor's speed in gigahertz (GHz), the faster it can process data. Many applications use multiple threads at the same time, so more cores can improve performance. Processors typically come in quad-core, hexa-core or higher. Unless you're building an ultra-high-performance gaming PC, you should stick to around 6 cores.
