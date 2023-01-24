@@ -13,3 +13,4 @@ Booting process on a computer is like vehicles or aircrafts like on my previous 
 # What is the CMOS Battery?
 The *CMOS battery* is used on the motherboard to supply power to CMOS RAM, which stores user settings, and other data required during botting process. The most commonly used CMOS battery found on most motherboards is CR2032.
 
+**Source:** (https://www.learncomputerscienceonline.com/bios/)
