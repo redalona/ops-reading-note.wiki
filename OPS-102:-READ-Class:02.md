@@ -11,3 +11,5 @@ you may need to make sure the drive you find will fit in your case. You must cho
 
 Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 CPU is can be compared to our brain, motherboard is like our spine without it the brain wouldn't function properly. RAM is like storage space that you rent to put your stuff in, the bigger the space the more stuff you can put in but only temporarily. Hard drive is like a diary that you write on and keep until lost. 
+
+**Source:** (https://www.wikihow.com/Build-a-Computer)
