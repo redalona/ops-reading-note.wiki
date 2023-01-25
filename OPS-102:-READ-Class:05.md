@@ -7,10 +7,9 @@
 - When you type a command it appears on the same line as the odd text. That text is there to tell you the computer is ready to accept a command, it’s the computer’s way of prompting you is called **Command Prompt** 
 
 
-- **Command Line"** is also called 
-"cli"*
+- **Command Line"** is also called "cli"* [Click Here](https://tutorial.djangogirls.org/en/intro_to_command_line/)
 
-  [Click here to find out more](https://tutorial.djangogirls.org/en/intro_to_command_line/)
+  
 
 - *The speed and efficiency is one reason why they are  still widely used today.*
 
