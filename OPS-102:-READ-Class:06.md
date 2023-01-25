@@ -5,7 +5,7 @@
 
  **Fascinating history**: What one home router can do - *The WRT54GL*
 
-### What makes the *Linksys WRT54GL* famous?
+## What makes the *Linksys WRT54GL* famous?
 - "People say, 'I had it, it worked, or a friend had it and it's been working ever since nonstop, so I went and bought one,'" La Duca said. Customers also know they can "quickly throw DD-WRT on there and do hotspots and VPNs with them. Even though you can do it on newer stuff, it seems like there is this interesting cult following behind it."
 ## Given it’s age, why do people continue to buy the Linksys WRT54GL?
 - **Linksys Global Product Manager Vince La Duca**, thinks big factors include the product's reliability, name recognition, and its support of open source firmware to unlock more advanced capabilities. Users can easily replace the Linksys firmware with third-party tools like DD-WRT and OpenWrt, which were originally built for the company’s WRT54G routers more than a decade ago.
