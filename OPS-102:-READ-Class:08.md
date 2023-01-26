@@ -1,10 +1,4 @@
-
-
-
-
-
-
-
+Here, We will learn about the purpose and use of ISO File.
 # Readings: Virtualization of Windows OS
 *Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.*
 
