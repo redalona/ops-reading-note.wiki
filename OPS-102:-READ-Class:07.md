@@ -26,7 +26,8 @@ Once a connection has been established between the SSH client and server, the da
 
 ## What is SFTP?
 - SFTP (SSH File Transfer Protocol) is a secure file transfer protocol. It runs over the [SSH protocol](https://www.ssh.com/ssh/protocol). It supports the full security and authentication functionality of SSH.
-[What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
+
+# [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 
 ## What is Windows Remote Desktop Connection?
