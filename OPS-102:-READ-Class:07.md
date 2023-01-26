@@ -1,7 +1,4 @@
-# Readings: Network Connectivity
-*Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.*
-
-Reading
+This topic will help you understand how important SSH Protocol is and How you can securely use RDP connections remotely.
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 
 ## What is the Secure Shell (SSH) Protocol?
