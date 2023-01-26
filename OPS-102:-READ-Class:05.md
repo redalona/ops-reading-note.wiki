@@ -15,7 +15,7 @@
 
 ## What are the commands to change directories, list the file’s contents and rename/move files?
 
->Some Examples of commands to change directories are "cd /, cd home, cd .. " *mv* for moving and renaming files.
+>Some Examples of commands to change directories are "cd /, cd ~, cd .. " *mv* for moving and renaming files.
 
 
 *Each of these tasks required its own program or command: one to change directories (cd), another to list their contents (ls), a third to rename or move files (mv), and so on.*
