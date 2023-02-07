@@ -1,3 +1,5 @@
+You will find yourself at some point of your career in the future that you will have to backup your system before everything you have worked hard for gets stop working. Make sure you have a back up or a restore point!
+
 # Backup Your System
 Below you will find some reading materials and additional resources that support today’s topic and the upcoming lecture.
 
