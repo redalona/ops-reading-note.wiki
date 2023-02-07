@@ -9,3 +9,7 @@ Review the Submission Instructions for guidance on completing and submitting thi
 [How to Use System Restore](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131)
 
 I could compare System Restore to my previous job as Aviation Maintenance Administrationmen (AZ). They have all datas done on our aircraft so if everything fails on our computer/server they have backup documents that relates to our aircraft.
+
+## Things I need to learn more about
+- What are Hot, Warm and Cold site?
+- What is a failover?
