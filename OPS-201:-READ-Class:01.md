@@ -11,5 +11,5 @@ Review the Submission Instructions for guidance on completing and submitting thi
 I could compare System Restore to my previous job as Aviation Maintenance Administrationmen (AZ). They have all datas done on our aircraft so if everything fails on our computer/server they have backup documents that relates to our aircraft.
 
 ## Things I need to learn more about
-- What are Hot, Warm and Cold site?
-- What is a failover?
+- What are Hot, Warm and Cold site? (https://www.seguetech.com/three-stages-disaster-recovery-sites/)
+- What is a failover? (https://www.techtarget.com/searchstorage/definition/failover)
