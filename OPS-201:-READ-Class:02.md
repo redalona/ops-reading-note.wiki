@@ -19,6 +19,4 @@ Review the introductory sections for each link below.
 
 ## [Tutorialspoint - What is a Shell?](https://www.tutorialspoint.com/unix/unix-what-is-shell.htm)
 
-This is like me when I was going to bootcamp. Getting introduced to things you don't know.
-
 ## Things I need to learn more about
