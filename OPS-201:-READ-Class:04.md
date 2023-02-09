@@ -1,3 +1,7 @@
+Using the troubleshooting techniques will help you identify, test and solve the problem easier during and even the next time you troubleshoot.
+
+I was a maintainer in the aviation field back when I was still in the Navy and We also use this technique when troubleshooting our aircraft.
+
 # Troubleshooting Techniques
 *Below you will find some reading materials and additional resources that support today’s topic and the upcoming lecture.*
 
