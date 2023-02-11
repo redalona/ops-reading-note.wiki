@@ -1,3 +1,7 @@
+Network sharing makes file sharing easier. No more  carrying USB or external hard drive when you are in the same network. 
+
+My analogy for this is having a equipment drawer. you can have it lock or you can have it opened and have your tools shared to everybody or keep it locked and have a copy of the keys to other people.
+
 # Windows Command Line Tools
 (Below you will find some reading material, code samples, and some additional resources that support today’s topic and the upcoming lecture.)
 
