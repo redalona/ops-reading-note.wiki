@@ -1,3 +1,7 @@
+Sometimes, we get comfortable with we we currently have. There would be times that we need to embrace the change.
+
+This is like getting a a new model of an aircraft. Same components different upgrades.
+
 OS Upgrade and Remote Access
 Below you will find some reading materials and some additional resources that support today’s topic and the upcoming lecture.
 
