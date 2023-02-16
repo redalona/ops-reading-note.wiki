@@ -1,3 +1,7 @@
+Being able to identify what happens to your computer is crucial since we as a cybersecurity engineering professional's job includes troubleshooting.
+
+This is like writing history in a book and passing it on to future generations.
+
 # Readings: System Log Analysis, Registry, Control Panel
 Below you will find some reading materials and some additional resources that support today’s topic and the upcoming lecture.
 
