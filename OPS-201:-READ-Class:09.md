@@ -1,3 +1,5 @@
+SOP is really important. It creates stability. Without SOP there would be chaos or things will get really messy if everyone just do their own thing.
+
 # Readings: Workstation Deployment SOP
 Below you will find some reading materials and some additional resources that support today’s topic and the upcoming lecture.
 
