@@ -1,3 +1,5 @@
+Definitely helpful especially when you work in tech industry. You wouldn't like losing your files without backup, right?
+
 # Imaging, Backup, and Recovery
 *Below you will find some reading materials and some additional resources that support today’s topic and the upcoming lecture.*
 
