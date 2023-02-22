@@ -15,4 +15,5 @@ Bookmark and Review
 
 Be sure to read this article to be prepared for our in-class discussion in Class 14:
 
+## Things I want to know more about
 ## [What Google Learned From Its Quest to Build the Perfect Team](https://www.google.com/amp/mobile.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.amp.html)
