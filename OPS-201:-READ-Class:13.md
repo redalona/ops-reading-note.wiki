@@ -15,7 +15,29 @@ EC2 Video Only
 Bookmark and Review
 ## [Privileged Access Cloud Security for Dummies](https://www.dummies.com/wp-content/uploads/Privileged-Access-Cloud-Security-For-Dummies-Thycotic-Special-Edition.pdf)
 
-Be sure to read this article to be prepared for our in-class discussion in Class 14:
+Looking at Typical Cloud Services
+The cloud is basically someone else’s servers in another location
+that allows you to use those resources when required. The cloud is
+an on-demand, shared network of connected computer resources.
+Cloud services are organized into several categories:
+- **Infrastructure as a Service (IaaS)**: Typically computing,
+networking, and storage that allows you to run your own
+platforms, such as operating systems, applications, and
+databases for your data
+- **Platform as a Service (PaaS)**: Platform dependencies such
+as operating systems, programming languages, databases,
+and web servers that run your applications
+4 Privileged Access Cloud Security For Dummies, Thycotic Special Edition
+These materials are © 2020 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.
+- **Software as a Service (SaaS)**: Typically an application or
+on-demand software that you subscribe to and use without
+worrying about the underlying dependencies
+- **Security Software as a Service (SECSaaS)** and Managed
+Security as a Service Providers (MSSP): Cloud solutions
+that help organizations with migrating to the cloud, finding
+skilled security resources, and reducing the dwell time to
+detect data breach security incidents, (which reduce the
+impact or cost of a data breach)
 
 ## [What Google Learned From Its Quest to Build the Perfect Team](https://www.google.com/amp/mobile.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.amp.html)
 
