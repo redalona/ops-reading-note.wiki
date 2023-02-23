@@ -19,6 +19,6 @@ Malware infections can damage Windows system files and other settings. One commo
 
 Before launching your web browser, check your homepage and connection settings. Simply go to the setttings window of your browser to check your homepage setting.
 
-- Step 6: Recover your files if Windows is corrupt
+- [Step 6: Recover your files if Windows is corrupt](https://www.techtarget.com/searchdisasterrecovery/definition/data-recovery)
 
 - [7: Keep your PC clean](https://www.avg.com/en/signal/ultimate-guide-to-speeding-up-and-cleaning-up-your-pc#)
