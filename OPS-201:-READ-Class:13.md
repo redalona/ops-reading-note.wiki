@@ -42,3 +42,4 @@ impact or cost of a data breach)
 ## [What Google Learned From Its Quest to Build the Perfect Team](https://www.google.com/amp/mobile.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.amp.html)
 
 ## Things I want to know more about
+Does cloud have backup? Where does it store its backup? 
