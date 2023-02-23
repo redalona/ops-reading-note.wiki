@@ -22,3 +22,6 @@ Before launching your web browser, check your homepage and connection settings. 
 - [Step 6: Recover your files if Windows is corrupt](https://www.techtarget.com/searchdisasterrecovery/definition/data-recovery)
 
 - [7: Keep your PC clean](https://www.avg.com/en/signal/ultimate-guide-to-speeding-up-and-cleaning-up-your-pc#)
+
+## Things I want to know more about?
+how can i use these malwares for the greater good?
