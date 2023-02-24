@@ -15,3 +15,4 @@ Definitely helpful especially when you work in tech industry. You wouldn't like 
 - ***Restoring guest OS files***. You can restore guest OS files for Windows FAT and NTFS file systems, and also ReFS with OS-level deduplication when running Windows Server 2012. Moreover, a special wizard and a virtual helper appliance provide support for 17 additional file systems. In all cases, Veeam Backup Free Edition is able to restore the guest files without having to extract the entire virtual disk image from the backup.
 - ***Restoring individual Microsoft Exchange and SharePoint items***. v7 makes easy work of restoring Exchange and SharePoint items from one agentless backups, even in the free edition.
 ## Things I want to know more about
+Are there other applications like veeam which also offers free service?
