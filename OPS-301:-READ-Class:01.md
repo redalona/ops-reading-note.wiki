@@ -25,7 +25,11 @@ The presentation layer is also called the Translation layer. The data from the a
 At the very top of the OSI Reference Model stack of layers, we find the Application layer which is implemented by the network applications. These applications produce the data, which has to be transferred over the network. This layer also serves as a window for the application services to access the network and for displaying the received information to the user. 
 
 3. Which layers are the “hardware layers”? What does that mean?
+- Network Layer, Data Link Layer, and Physical Layer are also known as Lower Layers or Hardware Layers.
+- 
 4. Which layers are the “software layers”? What does that mean?
+- Application Layer, Presentation Layer, and Session Layer are re also known as Upper Layers or Software Layers. 
+- 
 5. [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
 # Feel free to stop at “How to Use Wireshark”
