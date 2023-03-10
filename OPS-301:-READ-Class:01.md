@@ -30,14 +30,20 @@ At the very top of the OSI Reference Model stack of layers, we find the Applicat
 4. Which layers are the “software layers”? What does that mean?
 - Application Layer, Presentation Layer, and Session Layer are re also known as Upper Layers or Software Layers. 
 - 
-5. [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+## [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
 # Feel free to stop at “How to Use Wireshark”
 1. What is Wireshark?
+- Wireshark is a network protocol analyzer, or an application that captures packets from a network connection, such as from your computer to your home office or the internet.
 2. What is a packet?
+- Packet is the name given to a discrete unit of data in a typical Ethernet network.
 3. What 3 high-level things does Wireshark accomplish?
+- **Packet Capture**: Wireshark listens to a network connection in real time and then grabs entire streams of traffic – quite possibly tens of thousands of packets at a time.
+- **Filtering**: Wireshark is capable of slicing and dicing all of this random live data using filters. By applying a filter, you can obtain just the information you need to see.
+- **Visualization**: Wireshark, like any good packet sniffer, allows you to dive right into the very middle of a network packet. It also allows you to visualize entire conversations and network streams.
 
-Videos
+
+<br><br>Videos
 <br>[Understanding the OSI Model](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
 <br>[Data Communication](https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/)
 <br>[Packet, routers, and reliability](https://www.youtube.com/watch?v=aD_yi5VjF78)
