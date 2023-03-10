@@ -31,6 +31,7 @@ At the very top of the OSI Reference Model stack of layers, we find the Applicat
 - Application Layer, Presentation Layer, and Session Layer are re also known as Upper Layers or Software Layers. 
 - 
 ## [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+- Wireshark has many uses, including [troubleshooting networks](https://www.comptia.org/content/guides/a-guide-to-network-troubleshooting) that have performance issues. Cybersecurity professionals often use Wireshark to trace connections, view the contents of suspect network transactions and identify bursts of network traffic. It’s a major part of any IT pro’s toolkit – and hopefully, the IT pro has the knowledge to use it.
 
 # Feel free to stop at “How to Use Wireshark”
 1. What is Wireshark?
