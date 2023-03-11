@@ -48,3 +48,5 @@ At the very top of the OSI Reference Model stack of layers, we find the Applicat
 <br>[Understanding the OSI Model](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
 <br>[Data Communication](https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/)
 <br>[Packet, routers, and reliability](https://www.youtube.com/watch?v=aD_yi5VjF78)
+
+## Things I want to know more about
