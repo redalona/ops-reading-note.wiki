@@ -1,9 +1,8 @@
 # Network Traffic Analysis with Wireshark
 Below you will find reading material and additional resources that support today’s topic and the upcoming lecture.
+<br> This is a great start when studying networking. It shows how everything works together.
 
-Review the Submission Instructions for guidance on completing and submitting this assignment.
-
-Reading
+<br>Reading
 ## [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
 
 1. What does “OSI” stand for?
