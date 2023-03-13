@@ -9,6 +9,7 @@ Reading
 1. What does “OSI” stand for?
 - OSI stands for Open Systems Interconnection. It has been developed by ISO – ‘International Organization for Standardization‘, in the year 1984. It is a 7 layer architecture with each layer having specific functionality to perform. All these 7 layers work collaboratively to transmit the data from one person to another across the globe. 
 2. List the 7 layers of the OSI model and what each one is responsible for.
+![7 Layers](https://media.geeksforgeeks.org/wp-content/uploads/computer-network-osi-model-layers.png)
 - **Physical Layer (Layer 1)** :
 The lowest layer of the OSI reference model is the physical layer. It is responsible for the actual physical connection between the devices. The physical layer contains information in the form of bits. It is responsible for transmitting individual bits from one node to the next. When receiving data, this layer will get the signal received and convert it into 0s and 1s and send them to the Data Link layer, which will put the frame back together.  
 - **Data Link Layer (DLL) (Layer 2)** :
