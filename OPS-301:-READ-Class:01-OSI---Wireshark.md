@@ -51,3 +51,4 @@ At the very top of the OSI Reference Model stack of layers, we find the Applicat
 <br>[Packet, routers, and reliability](https://www.youtube.com/watch?v=aD_yi5VjF78)
 
 ## Things I want to know more about
+What are the connections of these OSI Layers to wireshark?
