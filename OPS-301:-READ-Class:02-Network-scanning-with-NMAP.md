@@ -10,7 +10,7 @@ For Lecture & Lab
 ## [What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
 
 1. **What is a port?**
-- A port is a virtual location where networking communication starts and ends (in a nutshell). For a more in-depth explanation, we need to establish a little background information. 
+- A port is a virtual location where networking communication starts and ends (in a nutshell).
 
 2. **What does a port scanner send to a port to check the current status?**
 - A port scanner sends a network request to connect to a specific TCP or UDP port on a computer and records the response.
