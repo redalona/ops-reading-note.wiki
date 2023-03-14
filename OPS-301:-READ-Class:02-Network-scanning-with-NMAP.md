@@ -25,8 +25,8 @@ For Lecture & Lab
 
 - UDP doesn’t have any error checking but tends to be faster. Live streaming and online video games often use UDP for this reason. UDP is a connectionless protocol, so programs that use UDP just send the data – and if you miss a packet, you will never get it again.
 
-## [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
-List and describe the ports used for the following:<br>
+## [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)<br>
+List and describe the ports used for the following:<br><br>
 **Telnet**: The telecommunication network protocol, or what we commonly call Telnet, communicates over TCP port 23.<br>
 **SSH**: Secure Shell. This communicates over TCP port 22.<br>
 **DNS**: Domain Name System. This DNS communication is commonly used to convert the name that you’re typing in to the IP address of the service. DNS are communicating over the UDP protocol using port 53.<br>
@@ -37,3 +37,4 @@ List and describe the ports used for the following:<br>
 [Ping](https://www.colocationamerica.com/how-does-ping-work): Remember that a ping test uses ICMP, so there are no real ports being used. ICMP basically roofs, or sits on top of, the IP address. Therefore it is not a layer four protocol. That means that you don't have to worry about assigning ports to a ping test. This makes the test simple, fast, and effective. In other words—less random.<br>
 
 ## Things I want to know more about
+What are the less common ports that are being used by big tech companies like google or any other social media platform?
