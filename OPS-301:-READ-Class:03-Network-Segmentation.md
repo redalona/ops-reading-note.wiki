@@ -8,7 +8,7 @@ Reading
 ## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 
 1. **What is CIDR notation? a CIDR block?**
-- CIDR notation is a way of representing a CIDR block, which is simply a range of IP addresses.
+- CIDR(Classless Inter-Domain Routing or supernetting) notation is a way of representing a CIDR block, which is simply a range of IP addresses.
 2. **How many octets are found in an IPv4 address?**
 - An IPv4 (version 4 of IP) address is usually represented as four 8-bit decimal numbers or octets separated by dots, for example 127.0.0.1 (localhost on most systems).
 3. **Setting binary aside and using the decimal system, what is the range of numbers found in an octet?**
