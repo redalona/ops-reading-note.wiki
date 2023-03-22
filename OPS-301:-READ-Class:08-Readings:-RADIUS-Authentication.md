@@ -38,3 +38,6 @@ As network administrators, we can control how a user is authenticated if someone
 <br>[Defense in Depth](https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/)
 <br>[RADIUS and TACACS](https://www.professormesser.com/security-plus/sy0-401/radius-and-tacacs-2/)
 [Kerberos](https://www.professormesser.com/security-plus/sy0-401/kerberos-2/)
+
+## Things I want to know more about
+- are there any alternative for RADIUS?
