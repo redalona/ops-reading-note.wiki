@@ -29,7 +29,7 @@ As network administrators, we can control how a user is authenticated if someone
    which may develop a successor protocol that better addresses the
    scaling and congestion control issues.
 2. What is RADIUS and what does it stand for?
--  **Remote Authentication Dial In User Service (RADIUS)**<br>
+-  **Remote Authentication Dial In User Service (RADIUS)**<br>[RADIUS is a client-server protocol and software that enables remote access servers to communicate with a central server to authenticate dial-in users and authorize their access to the requested system or service.](https://www.techtarget.com/searchsecurity/definition/RADIUS)
 3. Research: [What encryption algorithms does RADIUS use?](https://www.skillset.com/questions/which-of-the-following-types-of-encryption-is-used-by-radius-server)
 - The RADIUS sever use a symmetric encryption method. This means that private keys are used during authentication to the server. ECC (elliptic curve cryptography) and Quantum is not relevant here. Radius can operate over TLS, which is asymmetric to establish the connection.
 
