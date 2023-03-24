@@ -1,4 +1,5 @@
 We have hidden files from a local computer but isn't it interesting if we can do it on a cloud base application as well?
+
 Readings: 
 # VPC
 Below you will find reading material and additional resources that support today’s topic and the upcoming lecture.
