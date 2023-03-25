@@ -1,0 +1,29 @@
+Since, we already know how we can use VPN tunneling and NAT network, It is a good idea to learn how we can use them on a windows server and how it could be better than a regular computer.
+
+Readings: 
+# Windows Server
+Below you will find reading material and additional resources that support today’s topic and the upcoming lecture.
+
+Review the Submission Instructions for guidance on completing and submitting this assignment.
+
+Reading
+## [What’s the Difference Between Windows and Windows Server?](https://www.howtogeek.com/404763/whats-the-difference-between-windows-and-windows-server/)
+
+- If you load up a clean copy of Windows 10 and Windows Server 2016, it would be easy to confuse the two at first. They can have the same desktop, same start button, and even the same task view button. They use the same kernel and can feasibly run the same software. You can, for instance, install Google Chrome or Microsoft Office on both.<br><br>But the similarities stop there. Microsoft designed Windows 10 for use as a desktop you sit in front of, and Windows Server as a server (it’s right there in the name) that runs services people access across a network. While Windows Server does have a desktop option, [Microsoft recommends](https://click.linksynergy.com/deeplink?id=2QzUaswX1as&mid=24542&u1=htg/404763|xid:fr1679776555aaa&murl=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fevalcenter%2Fevaluate-windows-server-2019) installing Windows Server without a Graphical User Interface ([or removing it](https://www.howtogeek.com/111967/how-to-turn-the-gui-off-and-on-in-windows-server-2012/)), leaving just a command line to work which reduces the overhead needed to run the server. This includes a push to choose [Nano Server](https://docs.microsoft.com/en-us/windows-server/get-started/getting-started-with-nano-server), which drops the GUI and local login capabilities in exchange for using far less space than the standard Server install.
+- Windows Server Includes Server Software
+- Windows Server Supports Higher-End Hardware
+- Windows Server is Locked Down
+- Windows 10 Is the Familiar Desktop Experience
+- Windows Server is More Expensive, Too
+1. [What is a server, and how is it different from a regular computer? How would you describe this difference to a friend who doesn’t know much about computers?](https://www.webopedia.com/insights/difference-between-server-and-desktop/)
+- Many people mistakenly believe that a [server](https://www.webopedia.com/definitions/server/) is no different from a typical [desktop computer](https://www.webopedia.com/definitions/desktop-computer/). This couldn’t be further from the truth. While almost any computer that meets the minimum hardware requirements can run a server operating system that alone does not make a desktop computer a true server. Even if the desktop computer had similar processor speeds, memory and storage capacity compared to a server, it still isn’t a replacement for a real server. The technologies behind them are engineered for different purposes.<p>A [desktop computer](https://www.webopedia.com/definitions/desktop-computer/) system typically runs a user-friendly operating system and desktop applications to facilitate desktop-oriented tasks. In contrast, a [server](https://www.webopedia.com/definitions/server/) manages all network resources. Servers are often [dedicated](https://www.webopedia.com/definitions/dedicated/) (meaning it performs no other task besides server tasks). Because a server is engineered to manage, store, send and process data 24-hours a day it has to be more reliable than a desktop computer and offers a variety of features and hardware not typically used in the average desktop computer.</p>
+
+2. How does the way Windows Server receives updates differ from Windows Home and Pro?
+- While Windows 10 Home is finally getting a [pause updates feature](https://www.howtogeek.com/fyi/windows-10-home-will-finally-let-you-pause-updates/), Windows Server can disable updates entirely through group policy (as can [Windows 10 Enterprise](https://www.howtogeek.com/224471/how-to-prevent-windows-10-from-automatically-downloading-updates/) and Windows LTSB).
+- While Windows 10 lacks server-specific features, it makes up for it in other areas. Windows 10 updates arrive faster and more often, it has capabilities like [Timeline](https://www.howtogeek.com/348122/what-is-windows-10s-timeline-and-how-do-i-use-it/) and Cortana that are missing on Windows Server, and it isn’t as locked down
+
+3. Does Windows Server have different hardware requirements than Windows Home or Pro?
+- *Windows Server Supports Higher-End Hardware*<p>Windows Server also supports more powerful hardware. While Windows 10 Pro has a max limit of 2 TB of RAM, Windows Server allows for 24 TB. A desktop user is unlikely even to consider such a large amount of RAM, but servers can make good use of their greater RAM capacity, between managing many users, computers, and potential VMs through Hyper-V.</p><br><p>Windows 10 has a limit on processors as well. The Windows 10 Home edition only supports one physical [CPU](https://www.howtogeek.com/367931/htg-explains-how-does-a-cpu-actually-work/), while Windows 10 Pro supports two. [Server 2016 supports up to 64 sockets](https://docs.microsoft.com/en-us/windows-server/get-started/2016-edition-comparison). Similarly, a 32-bit copy of Windows 10 only supports 32 cores, and the 64-bit version support 256 cores, but Windows Server has no limit for cores.</p><p>To get something closer to these capabilities, you would have to use Windows 10 Pro for Workstations, which supports 4 CPUs and 6 TB of RAM.</p>
+
+## Things I want to know more about
+- Which is better, A cloud hosted window server or a physical window server?
