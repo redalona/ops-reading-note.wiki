@@ -19,9 +19,9 @@ Reading
 
 Skim
 
-    [Top 10 Dangerous DNS Attacks Types and The Prevention Measures](https://cybersecuritynews.com/dns-attacks/)
+[Top 10 Dangerous DNS Attacks Types and The Prevention Measures](https://cybersecuritynews.com/dns-attacks/)
 
 Videos
 
-    [Overview of DNS](https://www.professormesser.com/network-plus/n10-008/n10-008-video/an-overview-of-dns-n10-008/)
-    [DNS Record Types](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dns-record-types-n10-008/)
+[Overview of DNS](https://www.professormesser.com/network-plus/n10-008/n10-008-video/an-overview-of-dns-n10-008/)<br>
+[DNS Record Types](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dns-record-types-n10-008/)
