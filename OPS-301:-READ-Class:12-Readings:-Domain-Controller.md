@@ -1,3 +1,4 @@
+Domain controller gives you more control and advantage than just having a simple windows builtin in program that lets you limit access to a user.
 Readings: 
 # Domain Controller
 
