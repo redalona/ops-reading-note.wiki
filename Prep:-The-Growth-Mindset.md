@@ -1,3 +1,4 @@
+This topic is great for me since I have a really great Growth Mindset and it will definitely help get better results in my endeavors during this class.
 Prep Your Mindset
 Tasks
 
