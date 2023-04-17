@@ -1,3 +1,5 @@
+This topic matters because as technology advances and being online has been a part of our life to which we would want to be able to use remotely when using these kind of services.
+
 Readings: 
 # Cloud Security Principles and Frameworks
 
